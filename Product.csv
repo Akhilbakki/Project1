@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,Price
+P001,Laptop,Electronics,1200
+P002,Smartphone,Electronics,800
+P003,Desk Chair,Furniture,150
+P004,Office Desk,Furniture,300
+P005,Headphones,Electronics,100
+P006,Coffee Maker,Appliances,80
+P007,Tablet,Electronics,600
+P008,Monitor,Electronics,250
+P009,Printer,Electronics,200
+P010,Bookshelf,Furniture,180
